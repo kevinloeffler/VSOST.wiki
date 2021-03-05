@@ -1,4 +1,4 @@
-Welcome to the VSOST wiki!
+### Welcome to the VSOST wiki!
 
 A good place to start:
 
